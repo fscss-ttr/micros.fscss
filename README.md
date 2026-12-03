@@ -125,7 +125,7 @@ Caller passes a **pre-sized** index array (from `mirror` or hand-built). No inte
 
 ```css
 background: @alpha(#8f6bff, 35%);
-background: @alpha(var(--st-accent), 40%);
+background: @alpha($st-accent!, 40%);
 ```
 
 → `color-mix(in srgb, … amt, transparent)`.
