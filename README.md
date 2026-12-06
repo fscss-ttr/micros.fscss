@@ -176,6 +176,13 @@ libck fscss:micros
 yes
 
 ```
+**Or standalone xfcmd CLI:**
+
+```bash
+xfcmd libck fscss:micros
+
+```
+
 Adds helper snippets and a micros-demo/ (mirror + stagger + alpha).
 liboff micros removes snippets; demo files stay.
 Requires the IDE compiler ≥ 1.2.6
